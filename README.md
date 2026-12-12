@@ -2,8 +2,6 @@
 
 A Claude Code skill that audits a GitHub repository and fixes what makes it look unprofessional: README, LICENSE, `.gitignore`, CONTRIBUTING, tests and CI.
 
-<!-- Demo: add a GIF of the audit going from 3/8 to 8/8 -->
-
 ## Install
 
 Copy the folder into your skills directory:
@@ -49,4 +47,5 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). New checks are welcome, as long as each
 ## License
 
 [MIT](LICENSE)
+
 
