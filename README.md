@@ -1,4 +1,4 @@
-# repo-polish
+﻿# repo-polish
 
 A Claude Code skill that audits a GitHub repository and fixes what makes it look unprofessional: README, LICENSE, `.gitignore`, CONTRIBUTING, tests and CI.
 
@@ -9,14 +9,14 @@ A Claude Code skill that audits a GitHub repository and fixes what makes it look
 Copy the folder into your skills directory:
 
 ```bash
-git clone https://github.com/<your-user>/repo-polish.git
+git clone https://github.com/pr0mptK1ng/repo-polish.git
 cp -r repo-polish ~/.claude/skills/
 ```
 
 On Windows PowerShell:
 
 ```powershell
-git clone https://github.com/<your-user>/repo-polish.git
+git clone https://github.com/pr0mptK1ng/repo-polish.git
 Copy-Item -Recurse repo-polish "$env:USERPROFILE\.claude\skills\"
 ```
 
@@ -49,3 +49,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). New checks are welcome, as long as each
 ## License
 
 [MIT](LICENSE)
+
